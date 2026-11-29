@@ -30,6 +30,7 @@ tools:
 - name: mfassignr_mfassigncho
   owner: recetox
   revisions:
+  - 4d10bce8c07e
   - da64d663694b
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
@@ -48,6 +49,7 @@ tools:
 - name: mfassignr_recal
   owner: recetox
   revisions:
+  - 91af26deeb98
   - cfcf45ba58be
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics

@@ -54,6 +54,7 @@ tools:
   - 2a9afed42353
   - 3d8c0b287c51
   - 640e4eeab4e2
+  - 8de9d54f7a96
   - 9eab750c367d
   - a02b8b3f5a0c
   - a38bdcec9e4c
@@ -108,6 +109,7 @@ tools:
   - 543cbeef3949
   - 93d623d9979c
   - a2899db6bd6e
+  - c398c6b9381f
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore
 - name: poretools_winner
