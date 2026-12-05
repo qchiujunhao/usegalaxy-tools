@@ -147,6 +147,7 @@ tools:
   owner: devteam
   revisions:
   - 2899e5b8c52a
+  - 2b901d1b7aef
   - 2d7f0d455ad4
   - 30388d878f81
   - 85e38b31e8b3
@@ -214,6 +215,7 @@ tools:
   owner: devteam
   revisions:
   - 04866f817daa
+  - 49be7ffc00e2
   - 4d343c1f606b
   - 887a9bf73d1a
   - 8eb649e67987
@@ -374,6 +376,7 @@ tools:
   revisions:
   - 17b35d23731f
   - e38af83df163
+  - edec46248555
   tool_panel_section_id: sam_bam
   tool_panel_section_label: SAM/BAM
 - name: qualimap_bamqc
@@ -381,6 +384,7 @@ tools:
   revisions:
   - 19ece8afbaab
   - 30a201c9c310
+  - 950ea24d0079
   - ac607906f10a
   - e7fd6754d093
   tool_panel_section_id: sam_bam

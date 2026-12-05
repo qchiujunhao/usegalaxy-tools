@@ -115,6 +115,7 @@ tools:
   - 2a9afed42353
   - 645159bcee2d
   - 7b379e98b9a9
+  - 8de9d54f7a96
   - 9eab750c367d
   - a02b8b3f5a0c
   - a38bdcec9e4c
@@ -129,11 +130,13 @@ tools:
   - 5f76b20953e5
   - 93d623d9979c
   - a2899db6bd6e
+  - c398c6b9381f
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore
 - name: medaka_variant
   owner: iuc
   revisions:
+  - 08b033151e5c
   - 0f5f4a208660
   - 16fc9856b20a
   - 19f3b583a9b3
@@ -153,6 +156,7 @@ tools:
   - 0413e62b757a
   - 18505fe2bdb1
   - 22f6a0e7424f
+  - 5972da718355
   - 682d1e2c8be4
   - 84dcccebad3d
   - b2aae698b9d3
@@ -183,6 +187,7 @@ tools:
   - 0e9e7fcdd543
   - 1ca4ce7241fd
   - 2c72b8c09a70
+  - 2d54f4700496
   - 35666d44fe7a
   - 72b5e9dda577
   - 79e9a869f40e
@@ -209,6 +214,7 @@ tools:
   - cd11366d92cf
   - de24438c9988
   - e27815e82dd4
+  - e3c10e66ef8f
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore
 - name: pycoqc

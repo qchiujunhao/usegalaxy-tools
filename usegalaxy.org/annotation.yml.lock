@@ -7,6 +7,7 @@ tools:
   owner: crs4
   revisions:
   - 111884f0d912
+  - 8096daf9ce73
   - 8a22554cdde2
   - bf68eb663bc3
   - c105b66eaab1
@@ -21,6 +22,7 @@ tools:
   - 4efdca267d51
   - b734db305578
   - c2ef298da409
+  - d8b0de0554a9
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: augustus
@@ -30,6 +32,7 @@ tools:
   - 0fc0f9cf035a
   - 28433faa6e42
   - 534814b64234
+  - 87d00b751048
   - bd0e53f3a891
   - ca6d970d931c
   tool_panel_section_id: annotation
@@ -39,6 +42,7 @@ tools:
   revisions:
   - 2fdc599f2814
   - 6519ebe25019
+  - 70ce23f79431
   - 7be22100e5e1
   - aada0deea587
   - dc027fa56d55
@@ -67,6 +71,7 @@ tools:
   - 2babe6d5c561
   - 4048d82f0c88
   - 41030a6c03b7
+  - 4443b4dda2e9
   - 46ae58b1d792
   - 4e70d88adf2f
   - 602fb8e63aa7
@@ -150,6 +155,7 @@ tools:
   owner: iuc
   revisions:
   - 637ec5d5368c
+  - 6ecd78daae1b
   - 96e6283e4745
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -175,6 +181,7 @@ tools:
 - name: repeat_masker
   owner: bgruening
   revisions:
+  - 31763a56f1d7
   - 39b40a9a6296
   - 3f987772e283
   - 438f65cb1d14
@@ -217,6 +224,7 @@ tools:
   revisions:
   - 1f5641a52664
   - 31812e7a1315
+  - 96de1ae86e52
   - ded48b36f3b7
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -231,12 +239,14 @@ tools:
   - b095c69eab5b
   - b0f07e3d6f07
   - d129c3d0e920
+  - ebb952b8da2e
   - fea9e5d3fb28
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: optitype
   owner: iuc
   revisions:
+  - 9615db65e2e7
   - fd974c5df8bc
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -256,6 +266,7 @@ tools:
   - 809e42326fc2
   - 91887494eb97
   - 9b2b122d0415
+  - 9e5894291f21
   - dbe2b2204555
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -274,6 +285,7 @@ tools:
 - name: socru
   owner: iuc
   revisions:
+  - 72169ae89c12
   - ce0c9fe32e04
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -329,6 +341,7 @@ tools:
   - 2b21643ce8d7
   - 36093854bfc7
   - 8bc80c2a15b3
+  - d221bf907235
   - edcf603bedfd
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -337,6 +350,7 @@ tools:
   revisions:
   - 012171ba9fce
   - 42b38f6d9f68
+  - 92390a2cbb12
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: find_nested_alt_orfs
@@ -382,6 +396,7 @@ tools:
   - 10b84b577117
   - 1eafcc450052
   - 65c38d020fea
+  - aadbe1067c20
   - eb35257d2e29
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -399,12 +414,14 @@ tools:
   revisions:
   - 1563b58905f4
   - 554aa2a63f04
+  - b0e8176203e1
   - fa7086274673
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: freyja_demix
   owner: iuc
   revisions:
+  - 35853abaadbe
   - 53b22b7dff19
   - 945b31d82638
   - c0a0e79d7196
@@ -421,6 +438,7 @@ tools:
   - 1f89eeba299a
   - 3d9253661554
   - 54acd5139cab
+  - 59d38c697809
   - 640c0b8cc8bf
   - 948903a8555d
   - d0632d8bac6a
@@ -430,6 +448,7 @@ tools:
   owner: iuc
   revisions:
   - 373c1735d31f
+  - 44c396b0f5e1
   - 9f1660129403
   - cd0484c5f9f1
   - d58a57db7a96
@@ -443,6 +462,7 @@ tools:
   - 52bd683c6d3f
   - 579538ff939d
   - cb0d9eb033ef
+  - ec5826d33185
   - eeb5c054ecf8
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -512,6 +532,7 @@ tools:
   owner: bgruening
   revisions:
   - 1ac12c0cc7a0
+  - 4594ca417b13
   - 7ccc6234b54e
   - 8e9e228c54c4
   tool_panel_section_id: annotation
@@ -531,6 +552,7 @@ tools:
 - name: windowmasker
   owner: iuc
   revisions:
+  - 8966aef92e64
   - d90ae4a02efd
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -547,12 +569,14 @@ tools:
   revisions:
   - 20d725740701
   - 6b20d051d0dc
+  - fb8b3a37ac9c
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: amrfinderplus
   owner: iuc
   revisions:
   - 7844dbe4f8e2
+  - 96112e4c5e26
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: compleasm
@@ -560,6 +584,7 @@ tools:
   revisions:
   - 7109a27a11db
   - 8f20a5b9b282
+  - c8913c72ee87
   - cfec9601b25d
   - f421fd0c42ea
   - fc7334661489
@@ -576,12 +601,14 @@ tools:
   owner: iuc
   revisions:
   - 507d59b036c5
+  - 56c8992e77a9
   - 7075b7a5441b
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: icescreen
   owner: iuc
   revisions:
+  - 7768e94eebdd
   - cca2a89210ae
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -596,6 +623,7 @@ tools:
   owner: iuc
   revisions:
   - 1942e86e2ee1
+  - c03be23045b7
   - d77802fe76f7
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -609,6 +637,7 @@ tools:
   owner: bgruening
   revisions:
   - 6d8be3337e2a
+  - a069e75a344f
   - d6ede73082da
   - e7449b2c14bf
   tool_panel_section_id: annotation
@@ -616,6 +645,7 @@ tools:
 - name: helixer
   owner: genouest
   revisions:
+  - 5c98dee86b88
   - c2fc4ac35199
   - cef77c1fe708
   tool_panel_section_id: annotation
@@ -653,6 +683,7 @@ tools:
 - name: argnorm
   owner: iuc
   revisions:
+  - 9125d3f45f4d
   - d8e95a03321a
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -660,6 +691,7 @@ tools:
   owner: iuc
   revisions:
   - 876d26806584
+  - a43aa384ead4
   - bd5630d401cd
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -672,6 +704,7 @@ tools:
 - name: coreprofiler_allele_calling
   owner: iuc
   revisions:
+  - 3835ed53fdc9
   - b781bb77a985
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -679,6 +712,7 @@ tools:
   owner: iuc
   revisions:
   - 854b7c026a7e
+  - afa3ed793282
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: groot
@@ -696,6 +730,7 @@ tools:
 - name: orthofinder_onlygroups
   owner: iuc
   revisions:
+  - 74b030131a7b
   - b6ec80429d54
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -708,6 +743,7 @@ tools:
 - name: hmmer_alimask
   owner: iuc
   revisions:
+  - c18dbffbc454
   - e3e5f208e93c
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -715,11 +751,13 @@ tools:
   owner: iuc
   revisions:
   - 71863d3bf721
+  - e26abfad8ce5
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: hmmer_hmmbuild
   owner: iuc
   revisions:
+  - 104799b39986
   - 4b996c837ec8
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -727,11 +765,13 @@ tools:
   owner: iuc
   revisions:
   - a9dace1a1e36
+  - cbf88bb8b945
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: hmmer_hmmemit
   owner: iuc
   revisions:
+  - 544bf9c95490
   - be03abdc6451
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -739,17 +779,20 @@ tools:
   owner: iuc
   revisions:
   - 34b09461bf87
+  - 64271199b179
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: hmmer_hmmscan
   owner: iuc
   revisions:
   - 4a54e4c9188b
+  - ec70edb4acd4
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: hmmer_hmmsearch
   owner: iuc
   revisions:
+  - 08cbaba779b2
   - df7a52791be9
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -757,17 +800,20 @@ tools:
   owner: iuc
   revisions:
   - 9fdeca68a6b5
+  - b2f12ceedacf
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: hmmer_nhmmer
   owner: iuc
   revisions:
+  - 1a1e39306e04
   - 54b92ae4f75b
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: hmmer_nhmmscan
   owner: iuc
   revisions:
+  - e20829923d8b
   - fb1305d0d1c6
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -775,6 +821,7 @@ tools:
   owner: iuc
   revisions:
   - 37bcc9fb0bb1
+  - b68f1c97f63d
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: psauron

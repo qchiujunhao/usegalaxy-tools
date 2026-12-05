@@ -11,6 +11,7 @@ tools:
   - 58c35179ebf0
   - 708348a17fa1
   - d6f5fa4ee473
+  - df0082f25f47
   - e827f9aae031
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -38,6 +39,7 @@ tools:
   - 6c19daec423d
   - b12d81af0291
   - f4af63aaf57a
+  - f6ff91cb3120
   - fbf98f24097b
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -52,6 +54,7 @@ tools:
   - 6f66ae7c5f7a
   - 90d16db017d7
   - a37612abf7f9
+  - ce3c9c1ac7ca
   - ce44c6f2ba38
   - ea04b737afa0
   - f3a5f075498f
@@ -63,6 +66,7 @@ tools:
   revisions:
   - 62adf13b86ea
   - 74ec758e63a4
+  - 98fd01004439
   - 9a7c5b6d8f1e
   - 9fd8b69e6e68
   - b47c006d90c5
@@ -79,6 +83,7 @@ tools:
   - 914cfcba0ec8
   - 92198ab2345f
   - ae618321f34a
+  - c44f3c61f41c
   - cbf488da3b2c
   - cef79931dda5
   - eba36e001f45
@@ -87,6 +92,7 @@ tools:
 - name: salmon
   owner: bgruening
   revisions:
+  - 0080a42718be
   - 15cd64d7c58b
   - 30d90b851d3c
   - 49121db48873
@@ -103,6 +109,7 @@ tools:
   - 40985510cd98
   - 4f9c4e6566e5
   - 60f888039fb2
+  - a2b65af988d2
   - c971db6f0fe5
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -113,6 +120,7 @@ tools:
   - 5ae5c312d718
   - 87c11c05d238
   - ce5d418183c5
+  - e4eb8c4a82f6
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: sailfish
@@ -127,6 +135,7 @@ tools:
   - 43798b4caee0
   - 602de62d995b
   - 8b3e3657034e
+  - 8f51a7500540
   - ef2ad746b589
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -143,11 +152,13 @@ tools:
   - b060944b3989
   - cd9874cb9019
   - d027d1f4984e
+  - eaeb33f475e9
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: rgrnastar
   owner: iuc
   revisions:
+  - 090ac6a3da21
   - 3ea5a2a63fa2
   - 4014de1b6daf
   - 4074fc1940e2
@@ -178,6 +189,7 @@ tools:
   revisions:
   - 4418229c501e
   - 67b0b160903a
+  - 8332c892bd72
   - 8f6836089479
   - 916cb26bd9d3
   - fb117b3ee99a
@@ -201,6 +213,7 @@ tools:
   - 22cf48ad7b16
   - 6a6717a5f421
   - 86285ddd4512
+  - b6fd78078bb3
   - cf747d1bd79a
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -232,6 +245,7 @@ tools:
 - name: egsea
   owner: iuc
   revisions:
+  - 183afb27bcf1
   - 31ea4992b948
   - fba1660fb717
   tool_panel_section_id: rna_seq
@@ -249,6 +263,7 @@ tools:
   owner: iuc
   revisions:
   - 2b80a2596064
+  - 5a69f2ff055e
   - 704c401e0afb
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -264,12 +279,14 @@ tools:
   owner: iuc
   revisions:
   - 402e0b9cfd87
+  - 53fa0bb662be
   - 83f8b5ceff43
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: pizzly
   owner: iuc
   revisions:
+  - 59bdee6f554c
   - 91ef4a171202
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -277,6 +294,7 @@ tools:
   owner: iuc
   revisions:
   - 35e00077ba61
+  - 3edace061e89
   - 43a1c3e1a4d0
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -284,6 +302,7 @@ tools:
   owner: iuc
   revisions:
   - 72927fc9e9ed
+  - 99ed38e2c2e1
   - d696cf0a9622
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -293,6 +312,7 @@ tools:
   - 3a083c78896e
   - c24765926774
   - d1f7fa5bb3cb
+  - fbba3e57c350
   - fed9d0350d72
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -323,6 +343,7 @@ tools:
 - name: slamdunk
   owner: iuc
   revisions:
+  - 0459d98045c5
   - 141f65f7c7c8
   - 5a26589d95ad
   - 8b62f89924a7
@@ -341,6 +362,7 @@ tools:
   owner: iuc
   revisions:
   - 04936df18de3
+  - 0cb5796ccfa7
   - 24e94d84adc9
   - 55cf05b65ad5
   - ab87da55fe61
@@ -353,6 +375,7 @@ tools:
   owner: iuc
   revisions:
   - 04bb8bb7c198
+  - 7145282890c9
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: trinity_super_transcripts
@@ -360,6 +383,7 @@ tools:
   revisions:
   - 29472bde8854
   - 3064aa8755a0
+  - 3811b9bc43fe
   - 5c1fc038df6b
   - 6723249ce1bd
   - 6f480aee5877
@@ -379,6 +403,7 @@ tools:
   - d2bc35f3d1c5
   - d84caa5a98ad
   - db1f362cca3e
+  - f43f0ca95a07
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: trinity_abundance_estimates_to_matrix
@@ -389,6 +414,7 @@ tools:
   - 442e3696c634
   - 59fff1388bc2
   - 81a4697677e7
+  - 8b7448d99b7d
   - a009c96c5c18
   - ba3720d7e68b
   - bcc5f03f1900
@@ -401,6 +427,7 @@ tools:
   - 41db7569b4ba
   - 62b05e565a45
   - 870ac06dff8e
+  - 9fa50484098c
   - b1e9a0355166
   - be3f26533209
   - beafdd47f8cf
@@ -413,6 +440,7 @@ tools:
   - 2fb4ee002432
   - 56162e446004
   - 75f4e1859ed7
+  - 8322e64b552f
   - 893655fa55f9
   - 983552d5822d
   - b2bbe9a7f1b8
@@ -429,6 +457,7 @@ tools:
   - a35cba31d904
   - a5ec0e79a93a
   - aa38fa8c5815
+  - c670b8b67800
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: trinity_gene_to_trans_map
@@ -437,6 +466,7 @@ tools:
   - 7c7fbf13aadd
   - 964b7efe2639
   - ba460ccf0006
+  - ff5c4df05bee
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: trinotate
@@ -453,6 +483,7 @@ tools:
   - 0bcc35b10569
   - 1906cb429215
   - 206a71a69161
+  - 6d005443b243
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: mirdeep2_mapper
@@ -494,11 +525,13 @@ tools:
   revisions:
   - 05996586c8b3
   - 2b2bfeda00d0
+  - bd21dd94c221
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: chira_extract
   owner: iuc
   revisions:
+  - 44c50b0714d9
   - 73d2b7a8d94b
   - e7ee3aadf1a5
   tool_panel_section_id: rna_seq
@@ -506,6 +539,7 @@ tools:
 - name: chira_map
   owner: iuc
   revisions:
+  - 4ac1b4148127
   - 7925dd016f53
   - 95ddee768b61
   tool_panel_section_id: rna_seq
@@ -514,6 +548,7 @@ tools:
   owner: iuc
   revisions:
   - 6492560fe1b4
+  - 672029ec4a0b
   - 9930af9d17f8
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
@@ -522,6 +557,7 @@ tools:
   revisions:
   - 06ac35533793
   - 38d2b1f38992
+  - a2bba8b2db55
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: blockbuster
@@ -543,6 +579,7 @@ tools:
   - 298d81e5e138
   - b3f292d9f35d
   - d3377a16d881
+  - ecb3e2432f4f
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: brew3r_r
