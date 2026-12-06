@@ -11,11 +11,13 @@ tools:
   - 4c4ec859c31a
   - 840f29aad145
   - bc0117538945
+  - cce2623e64ee
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_searchcv
   owner: bgruening
   revisions:
+  - 1e2f30c440a4
   - 25ab6b4e376e
   - 5023535e9f8b
   - 69c44aab684e
@@ -37,6 +39,7 @@ tools:
   - 060ca94ac049
   - 0b98933cf0f7
   - 1a53edc4b438
+  - 6ece71719df2
   - cab63604ca1d
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -51,6 +54,7 @@ tools:
   revisions:
   - 0afd970bd8ae
   - 1dfc3ad13f43
+  - 2c0dae52bcca
   - 4bd75b45a7a1
   - 575cb355247c
   - 6708cb8547bc
@@ -67,6 +71,7 @@ tools:
   revisions:
   - 1a9c42974a5a
   - 1d0a1899645e
+  - 1f011ead749c
   - 2c6624cae3c5
   - 328ff3a13078
   - 64872c48a21f
@@ -119,23 +124,27 @@ tools:
   revisions:
   - 7422e87df409
   - b062aa285e75
+  - fd4ec5f6909d
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: model_prediction
   owner: bgruening
   revisions:
   - b6c2289292fa
+  - cbf36b5ec2c1
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: keras_model_config
   owner: bgruening
   revisions:
   - 00d1889e9ecc
+  - 4d6281c141d5
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: keras_model_builder
   owner: bgruening
   revisions:
+  - 0581dcfc466b
   - fe0e82a7d0ee
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -143,11 +152,13 @@ tools:
   owner: bgruening
   revisions:
   - 3b8fa4ea9727
+  - 7260394d42da
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_stacking_ensemble_models
   owner: bgruening
   revisions:
+  - b3ee1739bd10
   - b94babda32e4
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -155,17 +166,20 @@ tools:
   owner: bgruening
   revisions:
   - 418cafc53f8e
+  - d5950f9cdecb
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_estimator_attributes
   owner: bgruening
   revisions:
   - 0a43c856e1d8
+  - ad90ba983391
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_model_validation
   owner: bgruening
   revisions:
+  - 083cd481b54c
   - 7e5631773cea
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -173,41 +187,48 @@ tools:
   owner: bgruening
   revisions:
   - 4aa3666b66fa
+  - c02003b36bf8
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_sample_generator
   owner: bgruening
   revisions:
   - 6cf2a66c46f1
+  - ac87f91582d3
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_pairwise_metrics
   owner: bgruening
   revisions:
   - 3ff43fbb7ccf
+  - cfe921188b81
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_nn_classifier
   owner: bgruening
   revisions:
   - 900c42c3eef4
+  - b08be9b423a9
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_numeric_clustering
   owner: bgruening
   revisions:
   - 1bdac8249aa1
+  - 3f47455838a9
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_feature_selection
   owner: bgruening
   revisions:
   - 5bcf779d901f
+  - f02b9a8fd24c
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_data_preprocess
   owner: bgruening
   revisions:
+  - b7c7c9da1f82
   - dde13d557dc4
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -215,47 +236,55 @@ tools:
   owner: bgruening
   revisions:
   - 048d7bd59326
+  - 4e57fc04604d
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_regression_metrics
   owner: bgruening
   revisions:
+  - 32c09deb3897
   - c78a5fc9e758
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_discriminant_classifier
   owner: bgruening
   revisions:
+  - 49ad99846957
   - dea38330b78a
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_generalized_linear
   owner: bgruening
   revisions:
+  - 4c5081dab096
   - 57938c2f6ef5
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_model_fit
   owner: bgruening
   revisions:
+  - 2118651e3949
   - a293d7937700
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_train_test_split
   owner: bgruening
   revisions:
+  - 444a0c5da66b
   - e8e5736b632d
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_fitted_model_eval
   owner: bgruening
   revisions:
+  - 4518afec4129
   - e8694d796a7e
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_to_categorical
   owner: bgruening
   revisions:
+  - dd0598cb9c94
   - f86c0419af43
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -263,17 +292,20 @@ tools:
   owner: bgruening
   revisions:
   - 1d2a478bb514
+  - 40097499798c
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_lightgbm
   owner: bgruening
   revisions:
   - 16c442ecd6bf
+  - ab0c4cb885a7
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: sklearn_pca
   owner: bgruening
   revisions:
+  - 7f782e69afd0
   - fbf485fc2d30
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -281,11 +313,13 @@ tools:
   owner: bgruening
   revisions:
   - 31f6bf2382dc
+  - f7e7b133945f
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: scipy_sparse
   owner: bgruening
   revisions:
+  - 5118ae177119
   - 602b5fb7ef09
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -298,12 +332,14 @@ tools:
 - name: chopin2
   owner: iuc
   revisions:
+  - 8ea9dc1b0bd9
   - ee6c2152e092
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: flexynesis
   owner: bgruening
   revisions:
+  - 09749ea1dabd
   - 6eb6d8e78d06
   - d1dc88960179
   tool_panel_section_id: machine_learning
@@ -312,6 +348,7 @@ tools:
   owner: bgruening
   revisions:
   - 9c320e113a6d
+  - e2e821fefc69
   - e6c626b3013b
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -319,6 +356,7 @@ tools:
   owner: bgruening
   revisions:
   - 7a1bae3c974a
+  - ef5e601d32bc
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: flexynesis_plot
@@ -326,6 +364,7 @@ tools:
   revisions:
   - 5f69690716cb
   - 91d550761220
+  - bd20c938f6c4
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: flexynesis_utils
@@ -333,5 +372,6 @@ tools:
   revisions:
   - 0e86b191f856
   - 88244f1bdfcf
+  - efb526b25ff4
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning

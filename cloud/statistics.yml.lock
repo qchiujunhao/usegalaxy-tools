@@ -114,6 +114,7 @@ tools:
 - name: heatmap
   owner: ethevenot
   revisions:
+  - a17fd6d6ef90
   - b1667c118127
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
@@ -144,12 +145,14 @@ tools:
 - name: graphembed
   owner: iuc
   revisions:
+  - 4e25e18415c0
   - f28678233baf
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: iwtomics_loadandplot
   owner: iuc
   revisions:
+  - 34abac8eb3e7
   - ce633cc8f5f9
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
@@ -157,11 +160,13 @@ tools:
   owner: iuc
   revisions:
   - 1bc9150ed125
+  - 7db40b986b82
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: iwtomics_testandplot
   owner: iuc
   revisions:
+  - 6993163b4133
   - 94965e369be4
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
@@ -169,6 +174,7 @@ tools:
   owner: iuc
   revisions:
   - 4e73ea176c34
+  - a22d7edf60a2
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: anova
@@ -192,6 +198,7 @@ tools:
 - name: scipy_sparse
   owner: bgruening
   revisions:
+  - 5118ae177119
   - 602b5fb7ef09
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
@@ -212,6 +219,7 @@ tools:
   revisions:
   - 058bb29e28ba
   - 280f0db52654
+  - df19b13caeb8
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: nonparametric_rank_tests
