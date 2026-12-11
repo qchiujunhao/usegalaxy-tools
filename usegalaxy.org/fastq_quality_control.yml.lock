@@ -24,6 +24,8 @@ tools:
 - name: trimmomatic
   owner: pjbriggs
   revisions:
+  - 1e48c8ed7790
+  - 835d5ebf270d
   - 898b67846b47
   - b9aaed85cbd1
   - d94aff5ee623
@@ -40,14 +42,18 @@ tools:
   - 371299578b8e
   - 3d93dd18d9f8
   - 3dd49be3f7d3
+  - 5275ba5e44ee
   - 5e33b465d8d5
   - 75c93c70d094
   - 862943c10425
+  - 94b6bea727ae
+  - 97255f6fdf7e
   - 9a913cdee30e
   - a7e081ceb76a
   - abfd8a6544d7
   - b2f1f75d49c4
   - bf675f34b056
+  - ca7fced90f71
   - d2aaac19f42f
   - e4dd4c0622f6
   - f7985e0479b9
@@ -96,6 +102,7 @@ tools:
   - 02befcb391f5
   - 1ee282794de3
   - 654b3a274ed5
+  - dbd2e239117c
   tool_panel_section_id: fastq_quality_control
   tool_panel_section_label: FASTQ Quality Control
 - name: fastqe
