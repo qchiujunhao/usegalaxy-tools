@@ -8,6 +8,7 @@ tools:
   revisions:
   - 146b508457e8
   - 6d5c8a6ceea0
+  - c07811cb662d
   - cfe8742b704e
   - eaa563bd535a
   - f2625d1efadd
@@ -38,6 +39,7 @@ tools:
   owner: iuc
   revisions:
   - 507d59b036c5
+  - 56c8992e77a9
   - 7075b7a5441b
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -45,6 +47,7 @@ tools:
   owner: iuc
   revisions:
   - 1942e86e2ee1
+  - c03be23045b7
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: repeatmodeler
@@ -57,6 +60,7 @@ tools:
 - name: repeat_masker
   owner: bgruening
   revisions:
+  - 31763a56f1d7
   - ba6d2c32f797
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -66,12 +70,14 @@ tools:
   - 31f58ec0459a
   - 3f3e247c053d
   - c2ef298da409
+  - d8b0de0554a9
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: busco
   owner: iuc
   revisions:
   - 2babe6d5c561
+  - 4443b4dda2e9
   - 4e70d88adf2f
   - c5a90fa4b8dd
   tool_panel_section_id: annotation
@@ -85,6 +91,7 @@ tools:
 - name: compleasm
   owner: iuc
   revisions:
+  - c8913c72ee87
   - f421fd0c42ea
   - fc7334661489
   tool_panel_section_id: annotation
@@ -92,6 +99,7 @@ tools:
 - name: helixer
   owner: genouest
   revisions:
+  - 5c98dee86b88
   - c2fc4ac35199
   - cef77c1fe708
   tool_panel_section_id: annotation
@@ -135,6 +143,7 @@ tools:
 - name: argnorm
   owner: iuc
   revisions:
+  - 9125d3f45f4d
   - d8e95a03321a
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -142,6 +151,7 @@ tools:
   owner: iuc
   revisions:
   - 876d26806584
+  - a43aa384ead4
   - bd5630d401cd
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -154,6 +164,7 @@ tools:
 - name: coreprofiler_allele_calling
   owner: iuc
   revisions:
+  - 3835ed53fdc9
   - b781bb77a985
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -161,6 +172,7 @@ tools:
   owner: iuc
   revisions:
   - 854b7c026a7e
+  - afa3ed793282
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: groot
@@ -173,5 +185,6 @@ tools:
   owner: iuc
   revisions:
   - 321ceb58023e
+  - d0f5d9821854
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
