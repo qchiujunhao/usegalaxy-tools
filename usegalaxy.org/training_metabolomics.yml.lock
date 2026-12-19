@@ -5,6 +5,7 @@ tools:
 - name: msconvert
   owner: galaxyp
   revisions:
+  - 252d185267fc
   - 28ffaaa5739f
   - 331a50e8fd2f
   - 4493fdb346f0
@@ -21,12 +22,14 @@ tools:
   - 12def6edac2f
   - 35b6fe4d481c
   - 6de175c1f6ef
+  - 7a5044dc5312
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_fillpeaks
   owner: lecorguille
   revisions:
   - 26d77e9ceb49
+  - 3eef3a08dc31
   - a8d866a71ba1
   - bb9ee352fce0
   - ec9aebabc1d2
@@ -38,12 +41,14 @@ tools:
   - 2b676d5eb848
   - 3820e3f3b1cb
   - 71572faf938e
+  - 9058994d714f
   - d45a786cbc40
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_merge
   owner: lecorguille
   revisions:
+  - 20f8fc2ed3c4
   - 58b5a4b6e1da
   - 5bd125a3f3b0
   - 6d475a389abc
@@ -56,6 +61,7 @@ tools:
   - 33c0ca93f3ee
   - 8242376d9f35
   - aa252eec9229
+  - aab4629eae48
   - d2b82d89f848
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
@@ -64,6 +70,7 @@ tools:
   revisions:
   - 3990a65b45a4
   - 6550698fe60f
+  - 8f9ddc80b992
   - b02d1992a43a
   - f5d51091cf84
   tool_panel_section_id: metabolomics
@@ -80,6 +87,7 @@ tools:
   - 00e66c401366
   - 07cac38cbd29
   - 357df6c47d92
+  - 360836810cd5
   - 3f7790b73906
   - 83c4b4359ac4
   - a26afcf352fd
@@ -89,6 +97,7 @@ tools:
 - name: matchms_formatter
   owner: recetox
   revisions:
+  - 2d17d540ec2b
   - 5fa29e292e12
   - 604131c54f97
   - 6501d0287dcd
@@ -101,6 +110,7 @@ tools:
   owner: recetox
   revisions:
   - 2ec9253a647e
+  - bfdf5de99cd2
   - da7722f665f4
   - f52181a205d3
   tool_panel_section_id: metabolomics
@@ -109,6 +119,7 @@ tools:
   owner: recetox
   revisions:
   - 25625114618e
+  - b0a739025b81
   - ef3cbcdf5f5d
   - f2c1d0bbb074
   tool_panel_section_id: metabolomics
@@ -116,6 +127,7 @@ tools:
 - name: riassigner
   owner: recetox
   revisions:
+  - 3af9c2de8522
   - 984d5fa7acf5
   - 9b2fe4c49ecb
   - af25aa61c611
@@ -134,6 +146,7 @@ tools:
   - bf28a0fc0db6
   - bf32ae95a06f
   - e9fa79966366
+  - f2361e7d0b31
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: camera_annotate
@@ -143,6 +156,7 @@ tools:
   - 4b9ab71be05e
   - 512c2b701d96
   - 75a1b3f7bacc
+  - abc7c44ae8f7
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_export_samplemetadata
@@ -150,6 +164,7 @@ tools:
   revisions:
   - 4ea32e46b2d6
   - 94eb263cfab4
+  - cd9dfe647c4a
   - cdab04a1d1d7
   - e13c7bc91c63
   tool_panel_section_id: metabolomics
@@ -158,6 +173,7 @@ tools:
   owner: lecorguille
   revisions:
   - 024974037c4e
+  - 1676f41f5201
   - 8846a03995d3
   - 9291271ec4d9
   - c8bef8f6a1cb
@@ -170,6 +186,7 @@ tools:
   - 1ae878634ab3
   - 2a2850fdf29e
   - 444e3ed135e3
+  - 93874049fd5e
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: idchoice
@@ -182,6 +199,7 @@ tools:
   owner: melpetera
   revisions:
   - 2e580585782e
+  - 757b6dcfe32a
   - a31f3f802b2b
   - ec75de7f1e08
   tool_panel_section_id: metabolomics
