@@ -381,6 +381,7 @@ tools:
   revisions:
   - 19ece8afbaab
   - 30a201c9c310
+  - 950ea24d0079
   - ac607906f10a
   - e7fd6754d093
   tool_panel_section_id: sam_bam
